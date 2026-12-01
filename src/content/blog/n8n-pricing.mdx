@@ -1,0 +1,63 @@
+export const meta = {
+  title: "How Much Does n8n Cost? Cloud and Self-Hosted Pricing for Small Businesses",
+  seoTitle: "n8n Pricing: Cloud and Self-Hosted Costs | GuyShore",
+  description: "Compare n8n Cloud and self-hosted prices in euros, estimate workflow runs and first-year costs, and decide whether an AI agent is worth adding.",
+  date: "2026-12-01",
+  author: "Guy Sartori",
+  readingTime: "5 min read",
+  tags: ["n8n", "Automation", "Small business"],
+  breadcrumb: "n8n pricing",
+  translations: { pt: "n8n-preco-automacao-empresas" },
+  contact: {
+    title: "Want to price an automation for your business?",
+    subtitle: "Tell us what your team does repeatedly, which tools you use and how often the task runs. GuyShore can help you assess the integration and its ongoing maintenance.",
+    cta: "Request an automation estimate",
+  },
+};
+
+**n8n Cloud Starter costs €20 per month when billed annually (€240 per year) and includes 2,500 executions per month.** It’s a starting point for a small business that wants to connect a form to its CRM without managing a server. Choose Pro if you need more than 2,500 runs or features such as version history. Consider Community if your team can maintain the hosting and restore service when something breaks. [Official n8n pricing](https://n8n.io/pricing/)
+
+<PostButton href="#n8n-plans" label="See n8n prices and limits" position="intro" variant="ghost" />
+
+<h2 id="n8n-plans">How much does each n8n plan cost?</h2>
+
+| Option | Hosting | Listed price | Monthly executions included |
+|---|---|---|---|
+| Community | Managed by your team | €0 license fee for permitted internal use | No subscription quota |
+| Starter | n8n Cloud | €20/month billed annually (€240/year) | 2,500 |
+| Pro | n8n Cloud | €50/month billed annually (€600/year) | 10,000 at the listed tier |
+| Business | Managed by your team | €667/month billed annually (€8,004/year) | 40,000 |
+| Enterprise | n8n Cloud or self-hosted | Custom quote | Custom quota |
+
+Euro prices checked on 1 December 2026. The table shows advertised annual billing rates. Check VAT and the final amount at checkout. For Community, add the cost of a server, backups and maintenance time. [n8n price list](https://n8n.io/pricing/) · [Community edition license](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)
+
+## How many executions should I budget for?
+
+| Workflow at a service business | Runs in a 30-day month |
+|---|---:|
+| Log 600 quote requests | 600 |
+| Check for pending quotes once an hour | 720 |
+| Produce a daily summary | 30 |
+| Estimated total | 1,350 |
+| Total with a 20% buffer | 1,620 |
+
+An execution is one run of a complete workflow. If a single run validates a quote request, updates the CRM and alerts the salesperson, count one execution. Include separately scheduled workflows and leave room for retries. Starter still has room in this example. Checking pending quotes every 15 minutes instead brings the total to **3,510 executions before the buffer**. If an hourly check meets the team’s response target, keep it hourly. If you need 15-minute checks, budget for Pro and compare the estimate with dashboard usage after the first month.
+
+## What does the first year cost on Cloud versus self-hosting?
+
+Compare the same workflow on both options. In this example, building and testing the integration costs €900 either way, and the business values staff time at €30 per hour. The figures are before VAT and assume the business already pays for its CRM. Replace each figure with your own estimate.
+
+| Cost | Cloud Starter | Self-hosted Community |
+|---|---:|---:|
+| Implementation and testing | €900 | €900 |
+| Subscription or server | €20/month | €15/month |
+| Monitoring and maintenance | 0.5 h × €30 = €15/month | 2 h × €30 = €60/month |
+| **First-year total** | **€1,320** | **€1,800** |
+
+At those rates, Starter needs to save about **3 hours and 40 minutes of net work per month** to cover the first year at €30 per hour. Time ten requests before and during the pilot, include time spent correcting errors, and multiply the average saving by monthly volume. If the workflow uses a paid messaging provider or AI model, add that usage to the budget. [See how GuyShore builds automations and integrations](/services/automations-and-integrations).
+
+## When is an AI agent worth adding to n8n?
+
+Use form fields and fixed rules to route predictable requests. If customers send free-text emails, try AI for identifying the topic and drafting a reply. Have a salesperson approve the message before it goes out. Test with 20 anonymised requests, including unclear messages and ones with missing details. Compare the classifications with the team’s and time the review to see whether AI pays off. The 2.49.0 (17 November) and 2.50.0 (24 November) pre-releases include changes to controls on tools agents can use. [Human approval in n8n](https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools) · [Release 2.49.0](https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.0) · [Release 2.50.0](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.0)
+
+<PostContact />

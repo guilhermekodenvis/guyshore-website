@@ -1,0 +1,39 @@
+export const meta = {
+  title: "Faturação eletrónica em Portugal em 2027: ainda pode enviar faturas em PDF?",
+  seoTitle: "Faturação eletrónica 2027 em Portugal: PDF e prazos",
+  description:
+    "Veja até quando pode enviar faturas em PDF em Portugal, o que muda para as PME nos contratos públicos e como testar uma fatura em CIUS-PT.",
+  date: "2026-11-30",
+  author: "Guy Sartori",
+  readingTime: "4 min de leitura",
+  tags: ["Faturação eletrónica", "PME", "Portugal"],
+  breadcrumb: "Faturação eletrónica em 2027",
+  lang: "pt-PT",
+  translations: { en: "electronic-invoicing-portugal-2027" },
+};
+
+**O Orçamento do Estado para 2027, aprovado pelo Parlamento, prevê que as faturas em PDF continuem a ser aceites para efeitos fiscais até 31 de dezembro de 2027.** Prevê também prolongar até à mesma data o regime transitório das micro, pequenas e médias empresas nos contratos públicos. Em 30 de novembro de 2026, a lei aguardava publicação no Diário da República. [Proposta do OE 2027, artigos 77.º e 138.º](https://app.parlamento.pt/OE2027/HTML/OrcamentoEstado2027.html) · [Votação final de 24 de novembro](https://app.parlamento.pt/WebUtils/docs/doc.pdf?Fich=XVII_2_21_2026-11-24_ResultadoVotacoes_2026-11-24.pdf&Inline=true&Path=0RuaFxOuRRHqfQGsFYR3FM7lUg2%2FHyyzEXA1s9rfF4Jijtx7Sgq2Tig3FqXyeqLOYD7pNulTSC6MQD41nyOiQjEAIi55q2qbtVsoLRnT33NxvSnDXCsBCx2fCYOOYPSB%2B86QhCibHcevrDgun2xLsxv4txiqMwZxx8TSrxQwH9hltM8EbCSIcapD85CeT7t1o19H0VbD3VFmW69qlGSlAESmQ3lTRkC7jQfbKreGdf%2FbEsd58bjwShZg%2BKP5kEifzpw4PVtew9AsewJZmOig0R1hq3dltl2ZeArRMeJ6IyL6xNzXxi9w6AQR9UbcMrQl0z7xVbdLi7vbf3mbzouhdj161AOwCBE4NuTx%2Fme4st%2FMV%2FvUwcl0RrHkaJL%2FFCBNeIazzFhBApm5KREV7odatK%2BOZCcg%2FjWmHLZgpu5G43vK6oZuylaNg1MM2yUOha9A)
+
+<PostButton href="#prazos" label="Ver prazos por tipo de cliente" position="intro" variant="ghost" />
+
+<h2 id="prazos">Que prazo se aplica à sua próxima fatura?</h2>
+
+| Situação | Regra em vigor a 30 de novembro de 2026 | O que prevê o OE 2027 |
+|---|---|---|
+| Envia uma fatura em PDF a um cliente privado | O PDF é aceite para efeitos fiscais até 31 de dezembro de 2026. | Aceitação fiscal até 31 de dezembro de 2027. |
+| É uma micro, pequena ou média empresa abrangida pelo regime transitório dos contratos públicos | Pode usar mecanismos alternativos até 31 de dezembro de 2026. | Regime transitório até 31 de dezembro de 2027. |
+| É uma grande empresa e está abrangida pela obrigação num contrato público | A faturação eletrónica estruturada já é obrigatória. | A prorrogação do regime das PME não altera este cenário. |
+
+O regime de 2026 consta dos artigos 95.º, n.º 3, e 260.º, n.º 2, da Lei n.º 73-A/2025. O Código dos Contratos Públicos prevê exceções à obrigação de faturação estruturada, incluindo o ajuste direto simplificado. Confirme com o comprador público o procedimento, o formato e o canal de envio. [Lei do OE 2026](https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096) · [Guia da eSPap para fornecedores](https://espap.pt/FrontEnd/Paginas/Areas/SP_Fin/SP_Fin_FEAP_Fornecedores_tpl_1.aspx)
+
+## Qual é a diferença entre um PDF e uma fatura em CIUS-PT?
+
+O PDF apresenta os dados para leitura humana. Uma fatura estruturada em CIUS-PT organiza os dados em campos que o sistema do comprador consegue importar e validar. Imagine uma pequena empresa que faz manutenção para uma clínica privada e para uma câmara municipal. A clínica pode receber o PDF ao abrigo da regra fiscal aplicável. Se o contrato municipal exigir CIUS-PT, a empresa tem de enviar a fatura estruturada pelo canal indicado pela câmara. [Formatos e regras da eSPap para fornecedores](https://espap.pt/FrontEnd/Paginas/Areas/SP_Fin/SP_Fin_FEAP_Fornecedores_tpl_1.aspx)
+
+## Como testar o envio antes de faturar à câmara?
+
+1. **Peça os dados ao comprador.** Confirme o NIF, a referência da encomenda ou do compromisso, quando aplicável, e o canal que a câmara indica para o envio.
+2. **Verifique o programa de faturação.** Pergunte ao fornecedor se o seu plano gera faturas em CIUS-PT e se consegue enviá-las pelo canal indicado. Peça acesso a um ambiente de testes, se estiver disponível.
+3. **Faça um teste com dados fictícios.** Use uma fatura de manutenção com uma linha e uma referência de teste fornecida pelo comprador. Confira se o NIF, a referência e os totais correspondem aos dados introduzidos e se o destinatário confirma a aceitação do ficheiro. Se houver rejeição, corrija o campo indicado e volte a testar.
+
+Se a equipa copia manualmente dados das encomendas para o programa de faturação, esse é um ponto concreto para integrar. [Fale com a Guyshore sobre integrar a faturação](/pt/services/automations-and-integrations).
