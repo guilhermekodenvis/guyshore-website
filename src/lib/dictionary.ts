@@ -83,6 +83,8 @@ const en = {
     readThePost: "Read the post",
     viewAllPosts: "View all posts",
     allPosts: "All posts",
+    writtenOn: "Written on",
+    updatedOn: "Updated on",
     indexTitle: "Here is the content you need to stay up to date.",
     indexLead:
       "We share our expertise, our hands-on experience and what is happening in the market, so you stay ahead of your competitors.",
@@ -346,6 +348,8 @@ const pt: Dictionary = {
     readThePost: "Ler o artigo",
     viewAllPosts: "Ver todos os artigos",
     allPosts: "Todos os artigos",
+    writtenOn: "Escrito em",
+    updatedOn: "Atualizado em",
     indexTitle: "O conteúdo de que precisa para se manter atualizado.",
     indexLead:
       "Partilhamos o nosso conhecimento, a nossa experiência prática e o que está a acontecer no mercado, para que esteja um passo à frente da concorrência.",

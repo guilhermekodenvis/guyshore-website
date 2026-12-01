@@ -14,7 +14,6 @@ import {
   resolveLang,
 } from "@/lib/i18n";
 import {
-  formatPostDate,
   getAllPosts,
   getPostIn,
   postPath,
@@ -24,6 +23,12 @@ import { clampDescription } from "@/lib/seo";
 import { site } from "@/lib/site";
 import { postComponents } from "@/mdx-components";
 import { getFounder } from "@/lib/team";
+
+/** `YYYY-MM-DD` to `DD/MM/YYYY`, the format the post header uses. */
+function formatNumericDate(iso: string) {
+  const [y, m, d] = iso.split("-");
+  return `${d}/${m}/${y}`;
+}
 
 type Params = { params: Promise<{ lang: string; slug: string }> };
 
@@ -245,7 +250,21 @@ export default async function BlogPostPage({ params }: Params) {
               <span>{meta.author}</span>
             )}
             <span aria-hidden>·</span>
-            <time dateTime={meta.date}>{formatPostDate(meta.date, lang)}</time>
+            <span>
+              {dict.posts.writtenOn}:{" "}
+              <time dateTime={meta.date}>{formatNumericDate(meta.date)}</time>
+            </span>
+            {meta.updated && meta.updated !== meta.date ? (
+              <>
+                <span aria-hidden>·</span>
+                <span>
+                  {dict.posts.updatedOn}:{" "}
+                  <time dateTime={meta.updated}>
+                    {formatNumericDate(meta.updated)}
+                  </time>
+                </span>
+              </>
+            ) : null}
             <span aria-hidden>·</span>
             <span>{meta.readingTime}</span>
           </p>
